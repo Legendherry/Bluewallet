@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login — BlueWallet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand"><span class="logo"></span><span>BlueWallet</span></div>
+      <div class="nav">
+        <a href="index.html">Home</a>
+        <a class="btn" href="signup.html">Create account</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container section">
+    <div class="card" style="max-width:520px;margin:0 auto">
+      <h2>Welcome back</h2>
+      <form id="loginForm">
+        <label>Email<br><input class="input" type="email" name="email" required></label><br><br>
+        <label>Password<br><input class="input" type="password" name="password" required></label><br><br>
+        <button class="btn" type="submit">Login</button>
+      </form>
+      <p><small class="muted">Don’t have an account? <a href="signup.html">Sign up</a></small></p>
+    </div>
+  </div>
+
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

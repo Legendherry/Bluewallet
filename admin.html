@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — BlueWallet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand"><span class="logo"></span><span>BlueWallet Admin</span></div>
+      <div class="nav"><a href="dashboard.html">User Dashboard</a></div>
+    </div>
+  </header>
+
+  <div class="container section">
+    <div class="row">
+      <div class="col card">
+        <h3>Add Task</h3>
+        <form id="taskForm">
+          <label>Title<br><input class="input" id="t_title" required></label><br><br>
+          <label>Description<br><input class="input" id="t_desc" required></label><br><br>
+          <label>Link<br><input class="input" id="t_link" required placeholder="https://..."></label><br><br>
+          <label>Reward (₦)<br><input class="input" id="t_reward" type="number" value="50"></label><br><br>
+          <button class="btn" type="submit">Add Task</button>
+        </form>
+      </div>
+
+      <div class="col card">
+        <h3>Withdrawal Requests</h3>
+        <div id="withdrawals"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

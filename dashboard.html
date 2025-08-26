@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — BlueWallet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand"><span class="logo"></span><span>BlueWallet</span></div>
+      <div class="nav">
+        <a id="logoutBtn" href="#">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container section">
+    <div class="row">
+      <div class="col card">
+        <h3>Your Wallet</h3>
+        <div class="kpi">
+          <div class="item">
+            <div><strong>Balance</strong></div>
+            <div id="balance">₦0</div>
+          </div>
+          <div class="item">
+            <div><strong>Tasks today</strong></div>
+            <div><span id="tasksToday">0</span> / <span id="dailyLimit">15</span></div>
+            <div class="progress"><div id="tasksProgress"></div></div>
+          </div>
+          <div class="item">
+            <div><strong>Reward / task</strong></div>
+            <div>₦50</div>
+          </div>
+        </div>
+        <br>
+        <div class="card" style="background:#f9fafb">
+          <form id="withdrawForm">
+            <h4>Withdraw</h4>
+            <p class="muted">Minimum ₦1,000</p>
+            <div class="row">
+              <div class="col"><label>Amount (₦)<br><input class="input" type="number" id="withdrawAmount" min="1000" step="50" placeholder="1000"></label></div>
+              <div class="col"><label>Bank Name<br><input class="input" id="bankName" placeholder="e.g., Access Bank"></label></div>
+              <div class="col"><label>Account Number<br><input class="input" id="accountNumber" placeholder="0123456789"></label></div>
+            </div>
+            <br>
+            <button class="btn" type="submit" id="withdrawBtn">Request Withdrawal</button>
+          </form>
+          <p><small class="muted" id="withdrawHint"></small></p>
+        </div>
+      </div>
+
+      <div class="col card">
+        <h3>Today’s Tasks</h3>
+        <div id="taskList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

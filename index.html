@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BlueWallet — Earn ₦50 per task</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <span class="logo"></span>
+        <span>BlueWallet</span>
+      </div>
+      <nav class="nav">
+        <a href="login.html">Login</a>
+        <a class="btn" href="signup.html">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container hero">
+    <div class="badge">💙 Welcome to BlueWallet</div>
+    <h1>Complete simple tasks. Earn daily.</h1>
+    <p>Pay a one-time registration of ₦5,000, complete up to 15 tasks daily, and earn ₦50 per task (₦750/day). Withdraw anytime once you reach ₦1,000.</p>
+    <div>
+      <a class="btn" href="signup.html">Create account</a>
+      <a class="btn ghost" href="login.html">I already have an account</a>
+    </div>
+  </div>
+
+  <div class="container section">
+    <div class="row">
+      <div class="col card">
+        <h3>How it works</h3>
+        <ol>
+          <li>Register and pay ₦5,000 (securely via Paystack)</li>
+          <li>Complete up to 15 tasks per day</li>
+          <li>Earn ₦50 instantly per completed task</li>
+          <li>Withdraw once your balance reaches ₦1,000</li>
+        </ol>
+      </div>
+      <div class="col card">
+        <h3>Why BlueWallet?</h3>
+        <ul>
+          <li>Fast, simple, transparent</li>
+          <li>Secure login with Firebase</li>
+          <li>Clean dashboard &amp; instant wallet updates</li>
+          <li>Admin-reviewed withdrawals</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <small class="muted">© {year} BlueWallet • All rights reserved.</small>
+  </div>
+  <script>
+    document.querySelector('.footer small').innerHTML = "© {year} BlueWallet • All rights reserved.".replace("{year}", new Date().getFullYear());
+  </script>
+</body>
+</html>
